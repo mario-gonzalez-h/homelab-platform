@@ -1,0 +1,11 @@
+# Worklog
+
+## 12.2026
+
+- Installed Ubuntu Server 26.04.1 LTS on the Micron NVMe. Windows 11 stays on the Samsung NVMe.
+- Set up Wi-Fi with Netplan and checked it still works after a reboot.
+- Prepared the Inland 2 TB SSD and mounted it at /srv/homelab.
+- Set up SSH key authentication and the Windows SSH agent.
+- Decided to build one main hybrid cloud project instead of several separate servers.
+- Created the homelab-platform repo on GitHub.
+- Next: Docker Engine.
