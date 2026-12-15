@@ -34,6 +34,7 @@
 
 - I'm using Claude to plan the project and explain commands.
 - I run every command myself and write down what I learn.
+- I added Claude to the GitHub repo as an assistant I trigger with @claude. See decision 0004.
 
 ## Still to write
 

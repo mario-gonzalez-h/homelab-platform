@@ -19,3 +19,4 @@
 - Secrets management with SOPS or sealed secrets.
 - AWS: MFA on the root account, no access keys, and a budget alert.
 - AWS: GitHub OIDC role instead of stored keys.
+- Branch protection on main once I'm ready for a pull request flow.

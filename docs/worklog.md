@@ -9,3 +9,4 @@
 - Decided to build one main hybrid cloud project instead of several separate servers.
 - Created the homelab-platform repo on GitHub.
 - Next: Docker Engine.
+- Decided to add a Claude assistant to the repo (see decision 0004).
