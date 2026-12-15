@@ -4,6 +4,7 @@
 
 - SSH key authentication with an Ed25519 key and a passphrase.
 - The private key stays on my Windows PC.
+- Actions are pinned to commit SHAs. I only merge Dependabot updates after the release is at least 14 days old and I've compared the SHA to the tag.
 
 ## Open
 

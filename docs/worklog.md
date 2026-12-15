@@ -10,3 +10,4 @@
 - Created the homelab-platform repo on GitHub.
 - Next: Docker Engine.
 - Decided to add a Claude assistant to the repo (see decision 0004).
+- Dependabot opened a pull request for claude-code-action 1.0.298. I'm leaving it open until the release is 14 days old.
