@@ -8,6 +8,8 @@
 - Actions are pinned to commit SHAs.
 - The Claude assistant only starts for my comments, is read only, and its API key is a repo secret.
 - Turn on automatic security updates.
+- Git uses my GitHub noreply email, and GitHub blocks pushes that would expose my real one. My first eight commits were made before this and still show my real address.
+
 
 ## Open
 
