@@ -1,0 +1,2 @@
+- I stored my private key in my password manager as an SSH key item, and I turned on two step login for it.
+- The fingerprint in the vault matches the one from my key file.
