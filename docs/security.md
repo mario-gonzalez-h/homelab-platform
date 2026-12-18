@@ -7,13 +7,14 @@
 - UFW is on, with incoming blocked and only SSH allowed in.
 - Actions are pinned to commit SHAs.
 - The Claude assistant only starts for my comments, is read only, and its API key is a repo secret.
+- Turn on automatic security updates.
 
 ## Open
 
-- Turn on automatic security updates.
 - Move the server from Wi-Fi to Ethernet.
 - Back up my SSH private key.
 - Branch protection on main. First block force pushes and deletion, then require pull requests before Claude is allowed to write code.
+- Run apt update and apt upgrade by hand once a month for the regular updates.
 
 ## Dependabot policy
 
