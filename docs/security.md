@@ -2,22 +2,28 @@
 
 ## Done
 
-- SSH key authentication with an Ed25519 key and a passphrase.
-- The private key stays on my Windows PC.
-- Actions are pinned to commit SHAs. I only merge Dependabot updates after the release is at least 14 days old and I've compared the SHA to the tag.
+- SSH key login with an Ed25519 key and a passphrase. The private key only lives on my Windows PC.
+- SSH password login and root login are off.
+- UFW is on, with incoming blocked and only SSH allowed in.
+- Actions are pinned to commit SHAs.
+- The Claude assistant only starts for my comments, is read only, and its API key is a repo secret.
 
 ## Open
 
-- Disable SSH password authentication. I will test key login from a second terminal first.
-- Turn on the firewall (UFW), allowing SSH first.
 - Turn on automatic security updates.
 - Move the server from Wi-Fi to Ethernet.
+- Back up my SSH private key.
+- Branch protection on main. First block force pushes and deletion, then require pull requests before Claude is allowed to write code.
+
+## Dependabot policy
+
+- I only merge an action update after the release is 14 days old, and I check the SHA against the tag first.
 
 ## Planned
 
 - Remote access with Tailscale or WireGuard so no ports are open to the internet.
+- Limit SSH to the VPN once it is set up.
 - Trivy image scanning in CI.
 - Secrets management with SOPS or sealed secrets.
 - AWS: MFA on the root account, no access keys, and a budget alert.
 - AWS: GitHub OIDC role instead of stored keys.
-- Branch protection on main once I'm ready for a pull request flow.
