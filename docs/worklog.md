@@ -11,4 +11,4 @@
 - Next: Docker Engine.
 - Decided to add a Claude assistant to the repo (see decision 0004).
 - Dependabot opened a pull request for claude-code-action 1.0.298. I'm leaving it open until the release is 14 days old.
-- Turned off SSH password login and turned on UFW (build log 05 and 06).
+- Turned off SSH password login and turned on UFW (build log 05 and 06).- 12.18.2026: GitHub blocked a push that would have exposed my real email (GH007). I switched my Git email to the GitHub noreply address and turned the email block back on.
