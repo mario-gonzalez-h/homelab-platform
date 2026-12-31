@@ -43,7 +43,7 @@ passwordauthentication no
 mario@<server-ip>: Permission denied (publickey).
 ```
 
-- [Key login from a second terminal still works.]
+- Key login from a second terminal still works.
 
 ## Notes
 

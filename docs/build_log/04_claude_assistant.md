@@ -43,6 +43,4 @@
 
 ## Still open
 
-- Update docs/security.md using the feedback I agree with.
-- Turn on branch protection that requires pull requests, before I let Claude write code.
-- Review the Dependabot pull request for claude code action 1.0.298 after the release is 14 days old (around 12.26.2026).
+- Turn on pull request rules on main before I let Claude write code.
