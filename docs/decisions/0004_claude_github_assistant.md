@@ -47,3 +47,10 @@
 ## Review
 
 - Revisit when I build the CI/CD pipeline and when I set up AWS OIDC.
+
+## Updates
+
+- 12.30.2026: I tested it again with a new comment. It listed the open items in security.md correctly, changed nothing, and stayed read only.
+- Claude's own reply comment shows up as a skipped run, because the owner check blocks comments written by the bot.
+- Dependabot proposed updating the action from 1.0.291 to 1.0.298. I waited until the release was 14 days old, checked that the SHA matched the tag, and merged it.
+- Claude pointed out that nothing on GitHub stops a push straight to main yet. Pull request rules are still off, so I will turn them on before I let Claude write code.
